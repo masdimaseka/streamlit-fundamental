@@ -23,6 +23,9 @@ pages = {
                 st.Page("callback.py", title="callback"),
                 st.Page("layout.py", title="layout"),
                 st.Page("widget.py", title="widget"),
+                st.Page("caching.py", title="caching"),
+                st.Page("rerun.py", title="rerun"),
+                st.Page("fragments.py", title="fragments"),
             ],
         }
 
